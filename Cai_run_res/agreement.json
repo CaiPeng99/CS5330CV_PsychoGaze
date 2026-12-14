@@ -1,0 +1,78 @@
+{
+  "model_vs_Cai_Peng_raw": {
+    "frames": 2098,
+    "percent": 85.1,
+    "kappa": 0.736
+  },
+  "model_vs_Cai_Peng_cleaned": {
+    "frames": 2098,
+    "percent": 85.6,
+    "kappa": 0.746
+  },
+  "confusion_raw_rows_reference_cols_model": {
+    "away": {
+      "away": 802,
+      "distractor": 5,
+      "target": 53
+    },
+    "distractor": {
+      "away": 48,
+      "distractor": 83,
+      "target": 29
+    },
+    "target": {
+      "away": 117,
+      "distractor": 61,
+      "target": 900
+    }
+  },
+  "lag": {
+    "best_shift_frames": 0,
+    "approx_ms": 0,
+    "meaning": "positive = model is later than the reference",
+    "agreement_by_shift": {
+      "-10": 0.8028,
+      "-9": 0.8141,
+      "-8": 0.8248,
+      "-7": 0.8361,
+      "-6": 0.8458,
+      "-5": 0.8542,
+      "-4": 0.862,
+      "-3": 0.8678,
+      "-2": 0.8738,
+      "-1": 0.8773,
+      "0": 0.8789,
+      "1": 0.8743,
+      "2": 0.8692,
+      "3": 0.8629,
+      "4": 0.8549,
+      "5": 0.8483,
+      "6": 0.841,
+      "7": 0.8334,
+      "8": 0.8247,
+      "9": 0.8167,
+      "10": 0.8092
+    }
+  },
+  "excluded_trials_low_fps": [
+    1
+  ],
+  "settings": {
+    "frames": "out/frames.csv",
+    "manual": [
+      "/mnt/user-data/uploads/manual_Cai_Peng.csv"
+    ],
+    "out": "psy",
+    "win": [
+      0.3,
+      1.8
+    ],
+    "rt_range": [
+      0.3,
+      1.8
+    ],
+    "min_run": 3,
+    "max_gap": 3,
+    "min_fps": 20
+  }
+}
