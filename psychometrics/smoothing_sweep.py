@@ -17,7 +17,7 @@ import argparse, json, os, subprocess, sys
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ANALYZE = os.path.join(HERE, "analyze_session.py")
+# ANALYZE = os.path.join(HERE, "analyze_session.py")
 PSY = os.path.join(HERE, "psychometrics.py")
 METRICS = ("accuracy", "rt_s", "arrival_s", "first_fix_s", "dwell_target_s", "n_shifts")
 
